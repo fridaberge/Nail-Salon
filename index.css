@@ -1,0 +1,518 @@
+*{
+    margin: 0px;
+}
+
+#logo{
+    width: 100px;
+    margin-left: 2px;
+    margin-top: 2px;
+}
+
+header{
+    background-color: rgba(255, 255, 255, 0.7);
+    position: sticky;
+    top: 0px;
+    height: 105px;
+    z-index: 1;
+}
+
+nav a{
+    display: none;
+}
+
+header ul>li:hover{
+    background-color: lavender;
+    border-radius: 10px;
+    border-bottom: none;
+}
+            
+header ul>li{
+    border-bottom: 1px black solid;
+}
+
+header ul{
+    position: absolute;
+    right: 1vw;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+}
+
+header ul li{
+    text-decoration: none;
+    margin: 0.8vw;
+    padding: 5px;
+}
+             
+ul>li>a{
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    color:black;
+}
+
+nav ul{
+    position:absolute;
+    top:18px;
+}
+
+#behandlingene{
+    display: flex;
+    flex-direction: column;
+}
+
+#hoveddel>video{
+    width: 100%;
+}
+
+.vaaretjenester{
+    text-align: center;
+    padding: 50px;
+    padding-top: 10vw;
+    padding-bottom: 10vw;
+    margin-left: -10px; 
+    margin-right: -10px;
+    background-color: #F6F6F6;
+} 
+
+.vaaretjenester img{
+    width: 50px;
+    border-radius: 50%;
+} 
+
+.vaaretjenester p{
+    color:#5E5E5E;
+}
+
+.bokstjenester{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+   
+.tjenestene{
+    margin: 10px;
+    padding: 10px;
+    padding-top: 7vw;
+    width: 400px;
+    justify-content: space-between;
+}
+
+.tjenestene p{
+    color: #5E5E5E;
+}
+
+.tjenestene h3{
+    color: #434343;
+}
+
+#login, #timebestilling, #loggetinninfo, #registrerkunde{
+    padding: 15vw;
+    background-color: lavender;
+} 
+
+#bestilltime{
+    position: relative;
+    left: 100px;
+}
+
+#loggetinninfo>table{
+    text-align: center;
+    margin: 10px;
+    margin-left: -10px;
+    margin-top: 20px;  
+}
+
+.boks{ 
+    border: solid;
+    padding: 10vw;
+    margin: 10px;
+} 
+
+#boksene h2{
+    color: purple;
+}
+
+#boksene a{
+    text-decoration: none;
+} 
+
+.boks:hover{
+    background-color: lavender;
+}
+
+#boksene{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: center;
+}
+ 
+#kundenummerbestill{
+    position: relative; 
+    right: 53px
+}    
+
+#behandlingbestill{
+    position: relative;
+    right: 90px
+}
+ 
+#innskrivingsbokser{
+    margin: 5vw;  
+} 
+    
+#registrerkunde #txtFornavn{
+    position: relative;
+    left:35px;
+}
+
+#registrerkunde #txtEtternavn{
+    position: relative;
+    left: 25px;
+}
+
+#registrerkunde #txtMail{
+    position: relative;
+    left: 15px;
+}
+ 
+#registrer{
+    margin-top: 5vw;
+    position: relative;
+    left: 20px;
+}
+
+#name{
+    margin: 10px;
+}
+
+#password{
+    margin: 10px;
+    position: relative;
+    left: 30px; 
+} 
+
+#minimeny{
+    display: flex;
+    list-style-type: none;
+} 
+
+
+.knapp{
+    padding: 3vw;
+    margin: 2px;
+    background-color: white;
+}
+
+.knapp:hover{
+    background-color: lavender;
+    border: solid;
+}
+
+article{
+    display: none;
+}
+
+article:target{
+    display: initial;
+}
+
+footer{
+    background-color: lavender;
+    color: gray;
+    height: 15px;
+    padding: 20px;
+    width: 100%;
+    position: fixed;
+    bottom: 0px; 
+    
+}
+
+footer a>img{
+    width: 20px;
+    position: absolute;
+    right: 100px;
+    bottom: 15px;
+}
+
+body.bestilling-valg-side {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #faf9fd;
+    color: #30283e;
+}
+
+.bestilling-valg-side > header {
+    flex-shrink: 0;
+    background: #fff;
+}
+
+.bestilling-valg-side > main {
+    box-sizing: border-box;
+    flex: 1;
+    width: 100%;
+    padding: 4rem 1.25rem;
+    font-family: Arial, sans-serif;
+}
+
+.bestilling-valg-innhold {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.bestilling-valg-intro {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.bestilling-valg-merke {
+    margin-bottom: 0.8rem;
+    color: #79648f;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.bestilling-valg-intro h1 {
+    margin-bottom: 1rem;
+    color: #382b49;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.bestilling-valg-intro > p:last-child {
+    max-width: 34rem;
+    margin: 0 auto;
+    color: #716879;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.bestilling-valg-kortgruppe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.bestilling-valg-kort {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    border: 1px solid #e6e0ed;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(62, 43, 83, 0.05);
+    color: #30283e;
+    text-decoration: none;
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        border-color 180ms ease;
+}
+
+.bestilling-valg-kort--innlogging {
+    border-color: #ded3ee;
+    background: #f0eaf8;
+}
+
+.bestilling-valg-kort:hover {
+    transform: translateY(-4px);
+    border-color: #b7a0d0;
+    box-shadow: 0 14px 32px rgba(62, 43, 83, 0.1);
+}
+
+.bestilling-valg-kort:focus-visible {
+    outline: 3px solid #73538f;
+    outline-offset: 5px;
+}
+
+.bestilling-valg-etikett {
+    margin-bottom: 1.75rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    background: #f1edf6;
+    color: #70558b;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+}
+
+.bestilling-valg-kort--innlogging
+.bestilling-valg-etikett {
+    background: #e4d9f0;
+    color: #61447b;
+}
+
+.bestilling-valg-kort h2 {
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+}
+
+.bestilling-valg-beskrivelse {
+    margin-bottom: 2rem;
+    color: #716879;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+
+.bestilling-valg-knapp {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    margin-top: auto;
+    padding: 0.95rem 1.1rem;
+    border: 1px solid #ded3ea;
+    border-radius: 10px;
+    background: #faf8fd;
+    color: #62487c;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.bestilling-valg-kort--innlogging
+.bestilling-valg-knapp {
+    border-color: #70518c;
+    background: #70518c;
+    color: #fff;
+}
+
+.bestilling-valg-fotnote {
+    margin-top: 1.75rem;
+    color: #82788d;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.bestilling-valg-side > footer {
+    box-sizing: border-box;
+    position: relative;
+    bottom: auto;
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    min-height: 60px;
+    padding: 1.25rem 2rem;
+    background: #eee9f5;
+}
+
+.bestilling-valg-side > footer a > img {
+    right: 2rem;
+    bottom: 1.25rem;
+}
+
+
+
+@media all and (max-width:600px) {
+    
+header div>a>img{
+        display: initial;
+        position: absolute;
+        right:6vw;
+        top: 6vw;
+        z-index:2;
+    }
+    
+header{
+    background-color: none;
+    }
+    
+header nav a{
+    display: initial;
+    }
+    
+#meny_aapen{
+        display: none;
+    }
+            
+#meny_aapen:target{
+        display: initial;
+    }
+    
+    header ul>li:hover{
+    background-color: lavender;
+    border-radius: 10px;
+    border-bottom: none;
+}
+            
+header ul>li{
+    border-bottom: 1px black solid;
+}
+
+header ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+            
+header ul>li>a{
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    color:black;
+}
+
+
+header nav ul{
+    position:absolute;
+    top:20vw;
+    background-color: white;
+    margin: -5px;
+    padding: 10px;
+    
+}
+    
+#minimeny{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+}
+    
+    
+#boksene{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.bestilling-valg-side > main {
+    padding: 2.5rem 1rem;
+}
+
+.bestilling-valg-kortgruppe {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.bestilling-valg-kort {
+    padding: 1.5rem;
+}
+
+.bestilling-valg-intro {
+    margin-bottom: 1.75rem;
+}
+
+.bestilling-valg-side > footer {
+    padding-left: 1rem;
+    padding-right: 3.5rem;
+}
+
+.bestilling-valg-side > footer a > img {
+    right: 1rem;
+}
+
+    
+     
+}

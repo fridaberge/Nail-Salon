@@ -1,0 +1,252 @@
+/* Grunnoppsett */
+
+body.behandlinger-side {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #faf9fd;
+    color: #30283e;
+}
+
+.behandlinger-side > header {
+    flex-shrink: 0;
+    background-color: #fff;
+}
+
+.behandlinger-side > main {
+    box-sizing: border-box;
+    flex: 1;
+    width: 100%;
+    padding: 4rem 1.25rem;
+    font-family: Arial, sans-serif;
+}
+
+.behandlinger-innhold {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Introduksjon */
+
+.behandlinger-intro {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.behandlinger-merke {
+    margin-bottom: 0.8rem;
+    color: #79648f;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.behandlinger-intro h1 {
+    margin-bottom: 1rem;
+    color: #382b49;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.behandlinger-intro > p:last-child {
+    max-width: 35rem;
+    margin: 0 auto;
+    color: #716879;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Behandlingskort */
+
+.behandlinger-kortgruppe {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.behandlinger-kort {
+    box-sizing: border-box;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+    border: 1px solid #e6e0ed;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 0 8px 28px rgba(62, 43, 83, 0.05);
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.behandlinger-kort:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(62, 43, 83, 0.09);
+}
+
+.behandlinger-etikett {
+    margin-bottom: 1.5rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    background-color: #f0eaf8;
+    color: #70518c;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.behandlinger-kort h2 {
+    margin-bottom: 0.9rem;
+    color: #382b49;
+    font-size: 1.6rem;
+    line-height: 1.3;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+}
+
+.behandlinger-beskrivelse {
+    margin-bottom: 2rem;
+    color: #716879;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+}
+
+/* Pris og varighet */
+
+.behandlinger-fakta {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #eee9f4;
+}
+
+.behandlinger-fakta dt {
+    margin-bottom: 0.4rem;
+    color: #716879;
+    font-size: 0.8rem;
+}
+
+.behandlinger-fakta dd {
+    margin: 0;
+    color: #49365b;
+    font-size: 0.95rem;
+    font-weight: bold;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Bestillingsknapp */
+
+.behandlinger-knapp {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.95rem 1.1rem;
+    border: 1px solid #70518c;
+    border-radius: 10px;
+    background-color: #70518c;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 180ms ease;
+}
+
+.behandlinger-knapp:hover {
+    background-color: #5c4076;
+}
+
+.behandlinger-knapp:focus-visible {
+    outline: 3px solid #73538f;
+    outline-offset: 4px;
+}
+
+.behandlinger-fotnote {
+    margin-top: 1.75rem;
+    color: #82788d;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.behandlinger-tom {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    color: #716879;
+    text-align: center;
+}
+
+/* Bunntekst */
+
+.behandlinger-side > footer {
+    box-sizing: border-box;
+    position: relative;
+    bottom: auto;
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    min-height: 60px;
+    padding: 1.25rem 3.5rem 1.25rem 2rem;
+    background-color: #eee9f5;
+}
+
+.behandlinger-side > footer a > img {
+    right: 2rem;
+    bottom: 1.25rem;
+}
+
+/* Mobil */
+
+@media (max-width: 600px) {
+    .behandlinger-side > main {
+        padding: 2.5rem 1rem;
+    }
+
+    .behandlinger-intro {
+        margin-bottom: 1.75rem;
+    }
+
+    .behandlinger-kortgruppe {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .behandlinger-kort {
+        padding: 1.5rem;
+    }
+
+    .behandlinger-side > footer {
+        padding-left: 1rem;
+    }
+
+    .behandlinger-side > footer a > img {
+        right: 1rem;
+    }
+}
+
+/* Redusert bevegelse */
+
+@media (prefers-reduced-motion: reduce) {
+    .behandlinger-kort,
+    .behandlinger-knapp {
+        transition: none;
+    }
+
+    .behandlinger-kort:hover {
+        transform: none;
+    }
+}
