@@ -8,6 +8,9 @@ The project combines a salon website with a database-backed appointment booking 
 
 Customers can book a treatment, and an administrator can assign an employee to the appointment later. An appointment can therefore initially exist without an assigned employee.
 
+## Treatment Booking
+![Treatment booking page](screenshot.png)
+
 ## Features
 
 - Information about the salon, employees, and treatments.
