@@ -1,0 +1,223 @@
+/* Grunnoppsett */
+
+body.ansattoversikt-side {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #faf9fd;
+    color: #30283e;
+}
+
+.ansattoversikt-side > header {
+    flex-shrink: 0;
+    background-color: #fff;
+}
+
+.ansattoversikt-side > main {
+    box-sizing: border-box;
+    flex: 1;
+    width: 100%;
+    padding: 4rem 1.25rem;
+    font-family: Arial, sans-serif;
+}
+
+.ansattoversikt-innhold {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Overskrift og introduksjon */
+
+.ansattoversikt-intro {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.ansattoversikt-merke {
+    margin-bottom: 0.8rem;
+    color: #79648f;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.ansattoversikt-intro h1 {
+    margin-bottom: 1rem;
+    color: #382b49;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.ansattoversikt-intro > p:last-child {
+    max-width: 35rem;
+    margin: 0 auto;
+    color: #716879;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Ansattkort */
+
+.ansattoversikt-kortgruppe {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.ansattoversikt-kort {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e6e0ed;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 0 8px 28px rgba(62, 43, 83, 0.05);
+}
+
+.ansattoversikt-bildeomrade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: linear-gradient(135deg, #eee7f6, #f8f5fc);
+}
+
+.ansattoversikt-bilde {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.ansattoversikt-bildetekst {
+    color: #826a99;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.ansattoversikt-detaljer {
+    padding: 1.75rem;
+}
+
+.ansattoversikt-etikett {
+    margin-bottom: 0.65rem;
+    color: #79648f;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.ansattoversikt-detaljer h2 {
+    margin-bottom: 1.5rem;
+    color: #382b49;
+    font-size: 1.5rem;
+    line-height: 1.3;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+}
+
+/* Kontaktinformasjon */
+
+.ansattoversikt-kontakt {
+    padding-top: 1rem;
+    border-top: 1px solid #eee9f4;
+}
+
+.ansattoversikt-kontaktetikett {
+    margin-bottom: 0.4rem;
+    color: #716879;
+    font-size: 0.8rem;
+}
+
+.ansattoversikt-kontakt a {
+    color: #70518c;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.ansattoversikt-kontakt a:hover {
+    text-decoration: underline;
+}
+
+.ansattoversikt-kontakt a:focus-visible {
+    outline: 2px solid #73538f;
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+.ansattoversikt-mangler {
+    color: #82788d;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.ansattoversikt-tom {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    color: #716879;
+    text-align: center;
+}
+
+/* Bunntekst */
+
+.ansattoversikt-side > footer {
+    box-sizing: border-box;
+    position: relative;
+    bottom: auto;
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    min-height: 60px;
+    padding: 1.25rem 3.5rem 1.25rem 2rem;
+    background-color: #eee9f5;
+}
+
+.ansattoversikt-side > footer a > img {
+    right: 2rem;
+    bottom: 1.25rem;
+}
+
+/* Nettbrett */
+
+@media (max-width: 900px) {
+    .ansattoversikt-kortgruppe {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobil */
+
+@media (max-width: 600px) {
+    .ansattoversikt-side > main {
+        padding: 2.5rem 1rem;
+    }
+
+    .ansattoversikt-intro {
+        margin-bottom: 1.75rem;
+    }
+
+    .ansattoversikt-kortgruppe {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .ansattoversikt-detaljer {
+        padding: 1.5rem;
+    }
+
+    .ansattoversikt-side > footer {
+        padding-left: 1rem;
+    }
+
+    .ansattoversikt-side > footer a > img {
+        right: 1rem;
+    }
+}
